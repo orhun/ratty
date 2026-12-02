@@ -1,0 +1,19 @@
+wrote teapot.x3d: 250 vertices, 404 triangles
+250 vertices, 404 triangles
+view: perspective
+custom triangle_mesh: 250 vertices, 404 triangles
+{
+  "camera": {
+    "fov_degrees": 57.295780181884766,
+    "mode": "perspective",
+    "pitch_degrees": -10.0,
+    "roll_degrees": 0.0,
+    "warp": 0.0,
+    "yaw_degrees": 20.0,
+    "zoom": 1.0
+  },
+  "surface": "custom",
+  "vertices": 250,
+  "triangles": 404
+}
+Drag in the Ratty window to orbit. 'python3 ratty_ctl.py reset' restores the normal surface.

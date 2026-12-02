@@ -1,0 +1,25 @@
+{
+  "window": "Teapot terminal",
+  "camera": {
+    "fov_degrees": 81.35992431640625,
+    "mode": "perspective",
+    "pitch_degrees": -10.0,
+    "roll_degrees": 0.0,
+    "warp": 0.0,
+    "yaw_degrees": 20.0,
+    "zoom": 1.0
+  },
+  "surface": {
+    "kind": "custom",
+    "vertices": 250,
+    "triangles": 404,
+    "first_vertex": [
+      -0.040070001035928726,
+      0.22267000377178192,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "grid": "105x40"
+}

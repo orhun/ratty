@@ -1,0 +1,15 @@
+razzle run, sampled from outside every 5 s via Ratty's control socket
+t+3s surface=automatic   mesh_verts=  0 view=perspective yaw=  10.3 pitch=   4.6 warp=0.02 bg=[31, 31, 40] cursor_spin=6.0
+t+8s surface=automatic   mesh_verts=  0 view=perspective yaw=  10.3 pitch=   4.6 warp=0.60 bg=[31, 31, 40] cursor_spin=6.0
+t+13s surface=paper_plane mesh_verts=  0 view=perspective yaw=  29.3 pitch=  -3.5 warp=0.79 bg=[18, 45, 37] cursor_spin=6.0
+t+18s surface=gomboc      mesh_verts=  0 view=perspective yaw=  11.5 pitch= -12.1 warp=0.01 bg=[30, 18, 45] cursor_spin=6.0
+t+23s surface=wave        mesh_verts=  0 view=perspective yaw=   2.4 pitch= -12.4 warp=0.73 bg=[45, 18, 26] cursor_spin=6.0
+t+28s surface=sphere      mesh_verts=  0 view=perspective yaw=  20.7 pitch=   3.7 warp=0.19 bg=[38, 45, 18] cursor_spin=6.0
+t+33s surface=sphere      mesh_verts=  0 view=perspective yaw= -26.7 pitch=   0.5 warp=0.45 bg=[38, 45, 18] cursor_spin=6.0
+t+38s surface=custom      mesh_verts=  0 view=perspective yaw= -25.4 pitch=   0.7 warp=0.52 bg=[18, 42, 45] cursor_spin=6.0
+t+43s surface=cylinder    mesh_verts=  0 view=perspective yaw=   3.8 pitch=  -6.7 warp=0.13 bg=[45, 18, 20] cursor_spin=6.0
+t+48s surface=custom      mesh_verts=250 view=perspective yaw=  10.0 pitch=  -5.2 warp=0.77 bg=[18, 45, 38] cursor_spin=6.0
+t+53s surface=paper_plane mesh_verts=  0 view=perspective yaw= -23.0 pitch= -37.6 warp=0.04 bg=[37, 16, 56] cursor_spin=6.0
+t+58s surface=custom      mesh_verts=  0 view=perspective yaw= -54.5 pitch=  24.0 warp=0.59 bg=[16, 37, 56] cursor_spin=6.0
+t+63s surface=automatic   mesh_verts=  0 view=flat        yaw=  10.3 pitch=   4.6 warp=0.00 bg=[31, 31, 40] cursor_spin=1.4
+after: surface=automatic   mesh_verts=  0 view=flat        yaw=  10.3 pitch=   4.6 warp=0.00 bg=[31, 31, 40] cursor_spin=1.4
