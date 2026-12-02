@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<X3D profile='Interchange' version='4.0'><Scene>
+  <Background skyColor='0.09 0.07 0.06'/>
+  <Viewpoint description='Gobbler cursor' position='0 0 3'/>
+  <NavigationInfo type='"EXAMINE"'/>
+  <DirectionalLight direction='-0.4 -0.6 -1' intensity='1.2'/>
+  <Transform DEF='Spin'><Transform scale='0.1978 0.1978 0.1978' translation='-0.2027 0.2621 -0.0198'><Inline url='"gobbler.glb"'/></Transform></Transform>
+  <TimeSensor DEF='T' cycleInterval='6' loop='true'/>
+  <OrientationInterpolator DEF='R' key='0 0.5 1' keyValue='0 1 0 0, 0 1 0 3.1416, 0 1 0 6.2832'/>
+  <ROUTE fromNode='T' fromField='fraction_changed' toNode='R' toField='set_fraction'/>
+  <ROUTE fromNode='R' fromField='value_changed' toNode='Spin' toField='set_rotation'/>
+</Scene></X3D>
